@@ -1,0 +1,263 @@
+@media (max-width:1920px) {
+  .banner-img {
+    width: 746px;
+}
+.banner-img img{
+  height: auto;
+}
+}
+
+@media (max-width:1920px) {
+  .banner-img {
+    width: 746px;
+}
+.banner-img img{
+  height: auto;
+}
+}
+
+@media (min-width:1800px) {
+  .main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13% 0 8%;
+    margin-bottom: 2%;
+  }
+  #signUpBtn,
+  #join-now {
+  font-size: 14px;
+  padding: 9px 13px;
+}
+.banner-img {
+  margin: 17% 0px 16%;
+}
+.home-bg-blur {
+  width: 440px;
+  height: 200px;
+  top: 92%;
+  left: 23%;
+}
+.banner-doc-left {
+  width: 250px;
+  padding: 35px;
+  top: 75%;
+  left: 7%;
+}
+.banner-doc-right {
+  width: 220px;
+  padding: 20px;
+  top: 40%;
+  right: 9%;
+}
+
+  .sub-main {
+    max-width: 80%;
+    margin: 0 auto;
+  }
+  .achievement {
+    max-width: 70%;
+    padding: 0 10%;
+  }
+  .achievement > div:first-of-type {
+    margin: 15% 0 10px;
+  }
+  .pricing-plan-sec {
+    padding: 2% 0 4%;
+    margin: 40px 0;
+}
+.faq {
+  margin: 0 auto 70px;
+ }
+}
+
+
+@media (max-width:1799px) and (min-width:1670px){
+  .navbar {
+    align-items: center;
+    height: 90px;
+  }
+  .logo b {
+    font-size: 22px;
+    margin-top: 10px;
+  }
+  .logo svg {
+    width: 46px;
+    height: 46px;
+  }
+  #loginBtn {
+    font-size: 23px;
+  }
+  #signUpBtn,
+  #join-now {
+    font-size: 19px;
+    padding: 13px 26px;
+  }
+  #learn-more {
+    padding: 1px 25px;
+    font-size: 19px;
+  }
+  .main-container {
+    padding: 13rem 0 8%;
+  }
+  .main-content h1 {
+    font-size: 6rem;
+    margin-bottom: 8px;
+  }
+  .main-content p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+.banner-content {
+  margin-bottom: 20%;
+}
+  .banner-img {
+    width: 946px;
+    margin: 14% 0 16%;
+  }
+  .banner-img img{
+    height: 100vh;
+  }
+  .banner-doc-left {
+    width: 420px;
+    position: absolute;
+    top: 75%;
+    left: 0;
+  }
+  .banner-doc-right {
+    width: 420px;
+    position: absolute;
+    top: 40%;
+    right: 0;
+  }
+
+  .getting-started .student-tutor-btn-container #for-students {
+    padding: 10px 15px;
+}
+  .getting-started h2 {
+    font-size: 79px;
+}
+.getting-started p {
+  font-size: 1.3rem;
+  margin: 7px 0 25px;
+}
+.sub-main > div:first-of-type small,
+.achievement > div:first-of-type small {
+  font-size: 18px;
+}
+.sub-main > div:first-of-type h4,
+.achievement > div:first-of-type h4 {
+  font-size: 2em;
+  line-height: 1.1;
+}
+.review-card #ai-tutor, .review-card #pdf-summary, .review-card #Past-question {
+  padding: 43px 0px 43px 34px;
+}
+
+.review-card div div svg, .review-card2 div div svg {
+  width: 53px;
+  height: 53px;
+}
+.review-card div div h4 {
+  font-size: 18px;
+}
+.review-card #Past-question p, .review-card #ai-tutor p, .review-card #pdf-summary p {
+  font-size: 17px;
+}
+
+.review-card2 #virtual-campus, .review-card2 #text-to-voice {
+  padding: 43px 0px 43px 34px;
+}
+.review-card2 #virtual-campus h4, .review-card2 #text-to-voice h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+.review-card2 #text-to-voice p, .review-card2 #virtual-campus p {
+  font-size: 17px;
+}
+
+.our-achievement .achievement-span svg {
+  width: 38px;
+  height: 38px;
+}
+.our-achievement h5 {
+  font-size: 23px;
+}
+.our-achievement small {
+  font-size: 17px;
+}
+
+.pricing-plan-sec > div:first-of-type h3 {
+  font-size: 44px;
+}
+.pricing-plan-sec > div:first-of-type p {
+  font-size: 18px;
+}
+
+.pricing-card > div {
+  padding: 37px 34px 20px;
+  max-width: 400px;
+  width: 90%;
+}
+.pricing-card > div div:first-of-type h4 {
+  font-size: 21px;
+  color: #000;
+}
+.pricing-card .quantity-amm p {
+  font-size: 24px;
+}
+.pricing-card > div div span {
+  font-size: 18px;
+}
+.pricing-card > div p {
+  font-size: 18px;
+}
+.pricing-card > div button {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.faq h2 {
+  font-size: 37px;
+}
+.faq p {
+  font-size: 22px;
+}
+.faq-question {
+  height: 55px;
+}
+.faq-question h4 {
+  font-size: 20px;
+}
+
+footer {
+  height: 356px;
+  padding: 49px 0 20px;
+}
+.footer p {
+  font-size: inherit;
+}
+.social-media i {
+  font-size: 24px;
+}
+.social-media a {
+  font-size: 31px;
+}
+
+.footer ul b {
+  font-size: 22px;
+  line-height: 2;
+}
+.footer ul li {
+  margin-bottom: 8px;
+}
+.footer ul li a {
+  font-size: 18px;
+}
+
+footer .rights-reserved {
+  font-size: 16px;
+  margin-top: 0;
+}
+
+}

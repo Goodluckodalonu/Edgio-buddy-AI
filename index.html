@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgio.com</title>
+  <link rel="stylesheet" href="/style/style.css">
+  <link rel="stylesheet" href="/style/media-query.css">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <script src="/JS/index.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+  <div>
+      <nav class="allPadding">
+        <div class="navbar">
+          
+            <div class="logo">
+              <a href="index.html"><img src="/assets/images/Company=Euphoria, Style=Default, Dark mode=False (2).svg" alt="Logo"></a>
+            </a>                           
+            </div>
+            <ul>
+            <div class="btns">
+              <button id="loginBtn" type="submit">Login</button>
+              <button id="signUpBtn" type="submit">Sign Up</button>
+            </div>
+          </ul>
+        </div>
+      </nav>
+
+      <section class="main-container">
+        <div class="main-content hidden-content" data-aos="fade-up" data-aos-duration="1500">
+          <div class="text-content">
+            <h1>Study <span>Smart.</span></h1>
+            <p>Achieve your academic goals with learning paths, interactive <br> content, and real-time feedback with BuddyAi</p>
+          </div>
+          <div class="main-button">
+            <button id="join-now" type="submit">Join Now</button>
+            <button id="learn-more" type="submit">Learn More</button>
+          </div>
+          <div class="banner-content" data-aos="fade-up" data-aos-duration="1500">
+            <div class="banner-img">
+              <img src="./assets/images/buddy.jpg-removebg-preview.png" alt="">
+              <div class="home-bg-blur"></div>
+              <div class="banner-doc-left" data-aos="fade-left" data-aos-duration="1500">
+                <div class="banner-doc-top">
+                  <h5>Buddy</h5>
+                  <small>Just now</small>
+                </div>
+                <div>
+                  <div class="ai-text">
+                    <p>"Hey there! Excited to explore text-to-speech? Whether you want to convert articles, lessons, or presentations into natural-sounding audio, I’ve got you covered. </p>
+                  </div>
+                  <div class="insert-text">
+                    <input type="text" id="insert-text" placeholder="Insert Text">
+                  </div>
+                  <div class="Generate-text-Btn">
+                    <button><i class="fa-solid fa-microphone-lines"></i> Generate</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="banner-doc-right" data-aos="fade-right" data-aos-duration="1500">
+                <div class="banner-doc-top">
+                  <h5>Buddy</h5>
+                  <small>Just now</small>
+                </div>
+                <div>
+                  <div class="ai-text">
+                    <p>"Hi there! I’m Buddy 
+                      Ready to dive into generating some educational PDFs? Whether you're creating lesson plans, student handouts, quizzes, or detailed reports, I’m here to help you every step of the way. </p>
+                  </div>
+                  <div class="Generate-pdf-Btn">
+                    <button><i class="fa-solid fa-microphone-lines"></i> Insert pdf</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="getting-started">
+            <div class="student-tutor-btn-container" data-aos="fade-right" data-aos-duration="1500">
+              <button id="for-tutors">For Tutors</button>
+              <button id="for-students">For Students</button>
+            </div>
+            
+            <div data-aos="fade-left" data-aos-duration="1500">
+            <h2>Study Smart.</h2>
+            <p>Achieve your academic goals with learning paths, interactive content, <br> and real-time feedback with StudyBuddy</p>
+            <button id="get-started-btn"><span>Get Started <i class="fa-solid fa-arrow-right arrowspan"></i></span></button>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <div id="for-tutors-content">
+      <section class="sub-main" data-aos="fade-up" data-aos-duration="1500">
+        <div class="review-card-div-first-of-type" data-aos="fade-right" data-aos-duration="1500">
+          <small>Our Reviews <span></span></small>
+          <h4>Why Choose Us?</h4>
+        </div>
+        <div class="review-card">
+          <div id="Past-question" data-aos="zoom-in" data-aos-duration="100">
+            <div><svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16.958 32.3752H15.4163C9.60235 32.3752 6.69536 32.3752 4.88918 30.5689C3.08301 28.7629 3.08301 25.8558 3.08301 20.0418V15.4168C3.08301 9.60283 3.08301 6.69585 4.88918 4.88967C6.69536 3.0835 9.60235 3.0835 15.4163 3.0835H18.4997C24.3136 3.0835 27.2207 3.0835 29.0268 4.88967C30.833 6.69585 30.833 9.60283 30.833 15.4168V16.1877" stroke="#FBBC05" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M26.8353 22.2057C27.1626 21.3761 28.3367 21.3761 28.664 22.2057L28.7206 22.3495C29.5198 24.3759 31.1239 25.98 33.1502 26.7792L33.2941 26.8358C34.1237 27.1631 34.1237 28.3372 33.2941 28.6645L33.1502 28.7211C31.1239 29.5203 29.5198 31.1244 28.7206 33.1507L28.664 33.2946C28.3367 34.1241 27.1626 34.1241 26.8353 33.2946L26.7787 33.1507C25.9795 31.1244 24.3754 29.5203 22.349 28.7211L22.2052 28.6645C21.3756 28.3372 21.3756 27.1631 22.2052 26.8358L22.349 26.7792C24.3754 25.98 25.9795 24.3759 26.7787 22.3495L26.8353 22.2057Z" stroke="#FBBC05" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10.792 10.7915H23.1253M10.792 17.729H23.1253M10.792 24.6665H16.9587" stroke="#FBBC05" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+               <h4>Past Question <br> Generator</h4></div>
+            <p>Instantly generate past questions tailored to your course and exam needs</p>
+          </div>
+
+          <div id="ai-tutor" data-aos="zoom-in" data-aos-duration="2000">
+            <div><svg width="39" height="42" viewBox="0 0 39 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18.6875 10.5C11.4102 10.5 7.77155 10.5 5.51076 12.5502C3.25 14.6005 3.25 17.9004 3.25 24.5C3.25 31.0996 3.25 34.3996 5.51076 36.4497C7.77155 38.5 11.4102 38.5 18.6875 38.5C25.9647 38.5 29.6034 38.5 31.8643 36.4497C34.125 34.3996 34.125 31.0996 34.125 24.5C34.125 22.4528 34.125 20.7233 34.0576 19.25" stroke="#A01212" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round"/>
+              <path d="M30.0625 3.5L30.4816 4.7198C31.0312 6.31929 31.306 7.11904 31.8477 7.70243C32.3895 8.28585 33.1321 8.58177 34.6174 9.17364L35.75 9.625L34.6174 10.0764C33.1321 10.6682 32.3895 10.9642 31.8477 11.5476C31.306 12.131 31.0312 12.9307 30.4816 14.5302L30.0625 15.75L29.6434 14.5302C29.0938 12.9307 28.819 12.131 28.2773 11.5476C27.7355 10.9642 26.9929 10.6682 25.5076 10.0764L24.375 9.625L25.5076 9.17364C26.9929 8.58177 27.7355 8.28585 28.2773 7.70243C28.819 7.11904 29.0938 6.31929 29.6434 4.7198L30.0625 3.5Z" stroke="#A01212" stroke-opacity="0.88" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M19.5 17.5V31.5" stroke="#A01212" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14.625 21V28" stroke="#A01212" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9.75 22.75V26.25" stroke="#A01212" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M24.375 21V28" stroke="#A01212" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M29.25 22.75V26.25" stroke="#A01212" stroke-opacity="0.88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+               <h4>Ai <br> Tutor</h4></div>
+            <p>Get personalized guidance and real-time support with your AI-powered tutor</p>
+          </div>
+
+           <div id="pdf-summary" data-aos="zoom-in" data-aos-duration="3000">
+            <div><svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5.10449 13.1248V20.4165C5.10449 25.9162 5.10449 28.6661 6.81303 30.3746C8.52159 32.0832 11.2714 32.0832 16.7712 32.0832H18.2295C23.7292 32.0832 26.4791 32.0832 28.1876 30.3746C29.8962 28.6661 29.8962 25.9162 29.8962 20.4165V14.5832C29.8962 9.08345 29.8962 6.3336 28.1876 4.62504C26.4791 2.9165 23.7292 2.9165 18.2295 2.9165H17.5003" stroke="#224FE7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19.6875 24.7915H25.5208" stroke="#224FE7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19.6875 10.2085H25.5208" stroke="#224FE7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19.6875 17.5H25.5208" stroke="#224FE7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9.47949 24.0623C9.47949 24.0623 10.8905 24.452 11.667 26.2498C11.667 26.2498 13.1253 21.8748 16.042 20.4165" stroke="#224FE7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14.5837 7.2915H5.10449M14.5837 7.2915C14.5837 6.06611 11.1906 3.77669 10.3302 2.9165M14.5837 7.2915C14.5837 8.5169 11.1906 10.8063 10.3302 11.6665" stroke="#224FE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+               <h4>Pdf <br> Summary</h4></div>
+            <p>Convert detailed notes into concise, shareable PDF summaries effortlessly</p>
+          </div>
+        </div>
+
+          <div class="review-card2">
+            <div id="virtual-campus" data-aos="zoom-in" data-aos-duration="1500">
+              <div>
+                <svg width="45" height="44" viewBox="0 0 45 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M26.997 23.6405C26.7193 24.7894 25.4068 25.6014 22.7818 27.2254C20.2441 28.7951 18.9755 29.5801 17.9529 29.2646C17.5301 29.134 17.145 28.8864 16.8343 28.545C16.083 27.7196 16.083 26.1186 16.083 22.9167C16.083 19.7147 16.083 18.1137 16.8343 17.2882C17.145 16.947 17.5301 16.6992 17.9529 16.5688C18.9755 16.2533 20.2441 17.0382 22.7818 18.608C25.4068 20.2319 26.7193 21.0439 26.997 22.1929C27.1116 22.6671 27.1116 23.1662 26.997 23.6405Z" stroke="#BF5513" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M38.9961 20.1667C39.0003 21.0285 39.0003 21.9437 39.0003 22.9167C39.0003 31.1269 39.0003 35.2321 36.4498 37.7828C33.8991 40.3333 29.7939 40.3333 21.5837 40.3333C13.3734 40.3333 9.26822 40.3333 6.7176 37.7828C4.16699 35.2321 4.16699 31.1269 4.16699 22.9167C4.16699 14.7064 4.16699 10.6012 6.7176 8.05061C9.26822 5.5 13.3734 5.5 21.5837 5.5C22.5566 5.5 23.4718 5.5 24.3337 5.50424" stroke="#BF5513" stroke-width="3" stroke-linecap="round"/>
+                <path d="M34.4167 3.6665L34.8895 4.94439C35.5095 6.62004 35.8195 7.45787 36.4308 8.06905C37.042 8.68025 37.8798 8.99027 39.5555 9.61032L40.8333 10.0832L39.5555 10.556C37.8798 11.1761 37.042 11.4861 36.4308 12.0973C35.8195 12.7085 35.5095 13.5463 34.8895 15.2219L34.4167 16.4998L33.9438 15.2219C33.3238 13.5463 33.0138 12.7085 32.4026 12.0973C31.7913 11.4861 30.9535 11.1761 29.2778 10.556L28 10.0832L29.2778 9.61032C30.9535 8.99027 31.7913 8.68025 32.4026 8.06905C33.0138 7.45787 33.3238 6.62004 33.9438 4.94439L34.4167 3.6665Z" stroke="#BF5513" stroke-width="3" stroke-linejoin="round"/>
+                </svg>
+                 <h4>Virtual<br>Campus</h4>
+                </div>
+              <p>Experience a connected learning environment with our immersive virtual campus</p>
+            </div>
+
+            <div id="text-to-voice" data-aos="zoom-in" data-aos-duration="1500">
+              <div><svg width="44" height="43" viewBox="0 0 44 43" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30.9587 19.7085C30.9587 24.656 26.9478 28.6668 22.0003 28.6668C17.0528 28.6668 13.042 24.656 13.042 19.7085V12.5418C13.042 7.59429 17.0528 3.5835 22.0003 3.5835" stroke="#0E882E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M36.3337 19.7085C36.3337 27.6246 29.9164 34.0418 22.0003 34.0418M22.0003 34.0418C14.0842 34.0418 7.66699 27.6246 7.66699 19.7085M22.0003 34.0418V39.4168" stroke="#0E882E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M26.1791 8.32446C28.3411 8.05539 30.0548 6.34166 30.3239 4.17953C30.3648 3.85223 30.6282 3.5835 30.958 3.5835C31.2879 3.5835 31.5512 3.85223 31.5921 4.17953C31.8612 6.34166 33.5749 8.05539 35.7369 8.32446C36.0643 8.36519 36.333 8.62867 36.333 8.9585C36.333 9.28834 36.0643 9.55181 35.7369 9.59253C33.5749 9.8616 31.8612 11.5753 31.5921 13.7375C31.5512 14.0648 31.2879 14.3335 30.958 14.3335C30.6282 14.3335 30.3648 14.0648 30.3239 13.7375C30.0548 11.5753 28.3411 9.8616 26.1791 9.59253C25.8518 9.55181 25.583 9.28834 25.583 8.9585C25.583 8.62867 25.8518 8.36519 26.1791 8.32446Z" stroke="#0E882E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                 <h4>Text to <br>Voice</h4></div>
+              <p>Easily convert text into natural, clear speech for hands-free learning</p>
+            </div>
+        </div>
+      </section>
+
+      <div class="achievement" data-aos="fade-in" data-aos-duration="1500">
+        <div>
+          <small>Some Fun Facts <span id="border-bottom"></span></small>
+          <h4>Our Great <span>Achievement</span></h4>
+        </div>
+
+        <div class="our-achievement" data-aos="fade-in" data-aos-duration="1500">
+          <div class="achievement-span">
+            <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 28C21.9036 28 27.5 22.4036 27.5 15.5C27.5 8.59644 21.9036 3 15 3C8.09644 3 2.5 8.59644 2.5 15.5C2.5 22.4036 8.09644 28 15 28Z" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9 11.75C9.26186 12.4782 9.96845 13 10.799 13C11.6296 13 12.3362 12.4782 12.598 11.75M17.902 11.75C18.1639 12.4782 18.8704 13 19.701 13C20.5315 13 21.2381 12.4782 21.5 11.75" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10 18C11.1401 19.518 12.9554 20.5 15 20.5C17.0446 20.5 18.8599 19.518 20 18" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            <div>
+              <h5 data-aos="zoom-in" data-aos-duration="1500">1100</h5>
+              <small>Enrolled Student</small>
+            </div>              
+          </div>
+
+          <div class="achievement-span" data-aos="fade-in" data-aos-duration="1500">
+            <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 16.125C2.5 14.7443 3.61929 13.625 5 13.625C7.07106 13.625 8.75 15.3039 8.75 17.375V22.375C8.75 24.4461 7.07106 26.125 5 26.125C3.61929 26.125 2.5 25.0057 2.5 23.625V16.125Z" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19.3484 10.2578L19.0155 11.3329C18.7428 12.2139 18.6064 12.6544 18.7112 13.0023C18.7961 13.2836 18.9824 13.5263 19.2362 13.6859C19.55 13.8831 20.0246 13.8831 20.9739 13.8831H21.4789C24.6915 13.8831 26.2978 13.8831 27.0565 14.8341C27.1431 14.9428 27.2202 15.0584 27.287 15.1796C27.8706 16.2401 27.2071 17.6689 25.88 20.5264C24.6621 23.1486 24.0531 24.4598 22.9225 25.2315C22.8131 25.3061 22.7006 25.3766 22.5854 25.4426C21.395 26.125 19.9202 26.125 16.9705 26.125H16.3307C12.7571 26.125 10.9704 26.125 9.86018 25.0494C8.75 23.9736 8.75 22.2424 8.75 18.7799V17.5629C8.75 15.7433 8.75 14.8335 9.07292 14.0008C9.39585 13.168 10.0142 12.4833 11.2509 11.1139L16.3651 5.4507C16.4934 5.30868 16.5575 5.23765 16.6141 5.18844C17.1419 4.7291 17.9565 4.7808 18.418 5.30294C18.4675 5.35888 18.5215 5.43739 18.6295 5.59443C18.7985 5.84006 18.883 5.96289 18.9567 6.08456C19.616 7.17391 19.8155 8.46795 19.5135 9.69644C19.4797 9.83365 19.436 9.97513 19.3484 10.2578Z" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>              
+            <div>
+              <h5 data-aos="zoom-in" data-aos-duration="1500">780</h5>
+              <small>Academic Progress</small>
+            </div>              
+          </div>
+
+          <div class="achievement-span" data-aos="fade-in" data-aos-duration="1500">
+            <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M27.5 8.9375H24.0139C23.2625 8.9375 22.8867 8.9375 22.5325 8.83022C22.1782 8.72296 21.8656 8.51456 21.2404 8.09775C20.3026 7.47254 19.2328 6.75931 18.7013 6.5984C18.1699 6.4375 17.6063 6.4375 16.4791 6.4375C14.9464 6.4375 13.9584 6.4375 13.2693 6.72295C12.5801 7.0084 12.0382 7.55034 10.9543 8.6342L10.0005 9.58805C9.75623 9.83231 9.63409 9.95445 9.55869 10.075C9.27919 10.522 9.31016 11.0963 9.63611 11.5106C9.72405 11.6224 9.85861 11.7307 10.1277 11.9473C11.1224 12.7478 12.5565 12.6679 13.4573 11.7618L15 10.2098H16.25L23.75 17.7545C24.4404 18.449 24.4404 19.5748 23.75 20.2693C23.0596 20.9638 21.9404 20.9638 21.25 20.2693L20.625 19.6406M20.625 19.6406L16.875 15.8683M20.625 19.6406C21.3154 20.3351 21.3154 21.4611 20.625 22.1555C19.9346 22.85 18.8154 22.85 18.125 22.1555L16.875 20.8981M16.875 20.8981C17.5654 21.5925 17.5654 22.7185 16.875 23.413C16.1846 24.1073 15.0654 24.1073 14.375 23.413L12.5 21.5267M16.875 20.8981L14.375 18.3981M12.5 21.5267L11.875 20.8981M12.5 21.5267C13.1904 22.2212 13.1904 23.3472 12.5 24.0417C11.8096 24.7361 10.6904 24.7361 10 24.0417L6.47046 20.4386C5.74519 19.6982 5.38255 19.3281 4.91794 19.1327C4.45333 18.9375 3.9351 18.9375 2.89867 18.9375H2.5" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M27.5 18.9375H24.375" stroke="#666666" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M10.625 8.9375H2.5" stroke="#666666" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>                           
+            <div>
+              <h5 data-aos="zoom-in" data-aos-duration="1500">82%</h5>
+              <small>Student Engagement</small>
+            </div>              
+          </div>
+
+          <div class="achievement-span" data-aos="fade-in" data-aos-duration="1500">
+            <svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12.5 17.0363C12.677 17.3261 12.8871 17.6005 13.1302 17.8535C14.6396 19.4244 16.9402 19.67 18.697 18.5903C19.0225 18.3901 19.3292 18.1446 19.609 17.8535L23.6582 13.6393C25.4472 11.7773 25.4472 8.75845 23.6582 6.89648C21.8691 5.0345 18.9685 5.03451 17.1794 6.89648L16.2875 7.82473" stroke="#666666" stroke-width="3" stroke-linecap="round"/>
+              <path d="M13.7129 23.175L12.8206 24.1035C11.0316 25.9655 8.13089 25.9655 6.34182 24.1035C4.55273 22.2415 4.55273 19.2227 6.34182 17.3607L10.3911 13.1465C12.1802 11.2845 15.0809 11.2845 16.8699 13.1465C17.113 13.3994 17.323 13.6737 17.5 13.9635" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+              <path d="M26.25 20.5H23.6514M20 26.75V24.1514" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3.75 10.5H6.34861M10 4.25V6.84861" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>                          
+            <div>
+              <h5 data-aos="zoom-in" data-aos-duration="3000">83%</h5>
+              <small>Student Connecting</small>
+            </div>              
+          </div>
+
+        </div>
+      </div>
+
+      <section class="pricing-plan-sec" data-aos="fade-in" data-aos-duration="1500">
+        <div data-aos="fade-in">
+          <h3>Our pricing plan</h3>
+          <p>Here's our pricing plan: affordable, straightforward, and no <br> hidden fees. That's it. Let's get started!</p>
+        </div>
+
+        <div class="pricing-card">
+          <div class="basic" data-aos="fade-in" data-aos-duration="1500">
+            <div class="quantity-amm">
+              <h4>Basic</h4>
+              <p>$9 <bb data-aos="fade-up" data-aos-duration="1500">9</bb><span>/Monthly</span></p>
+            </div>
+
+            <div class="basic-content" data-aos="fade-in" data-aos-duration="1500">
+              <p>
+                <i class="fa-solid fa-check"></i>
+                Weekly online meeting
+              </p>
+
+              <p>
+                <i class="fa-solid fa-check"></i>
+               Unlimited learning access
+             </p>
+
+             <p>
+              <i class="fa-solid fa-check"></i>
+             24/7 technical support
+           </p>
+
+           <p>
+            <i class="fa-solid fa-check"></i>
+           Personal training
+           </p>
+           </div> 
+           <button type="submit" data-aos="zoom-in" data-aos-duration="1500">Buy Plan</button>
+         </div>
+
+         <div class="Standard" data-aos="fade-in" data-aos-duration="1500">
+          <div class="quantity-amm">
+            <h4>Standard</h4>
+            <p>$14 <bb data-aos="fade-up" data-aos-duration="1500">9</bb><span>/Monthly</span></p>
+          </div>
+
+          <div data-aos="fade-in" data-aos-duration="1500">
+            <p>
+              <i class="fa-solid fa-check"></i>
+              Weekly online meeting
+            </p>
+
+            <p>
+              <i class="fa-solid fa-check"></i>
+             Unlimited learning access
+           </p>
+
+           <p>
+            <i class="fa-solid fa-check"></i>
+           24/7 technical support
+         </p>
+
+         <p>
+          <i class="fa-solid fa-check"></i>
+         Personal training
+         </p>
+
+         <p>
+          <i class="fa-solid fa-check"></i>
+         Personal training
+         </p>
+         </div>  
+         <button type="submit" data-aos="zoom-in" data-aos-duration="1500">Buy Plan</button>   
+       </div>
+
+       
+       <div class="premium" data-aos="fade-in" data-aos-duration="1500">
+        <div class="quantity-amm">
+          <h4>Premium</h4>
+          <p>$19 <bb data-aos="fade-up" data-aos-duration="1500">9</bb><span>/Monthly</span></p>
+        </div>
+
+        <div data-aos="fade-in" data-aos-duration="1500">
+          <p>
+            <i class="fa-solid fa-check"></i>
+            Weekly online meeting
+          </p>
+
+          <p>
+            <i class="fa-solid fa-check"></i>
+           Unlimited learning access
+         </p>
+
+         <p>
+          <i class="fa-solid fa-check"></i>
+         24/7 technical support
+       </p>
+
+       <p>
+        <i class="fa-solid fa-check"></i>
+       Personal training
+       </p>
+
+       <p>
+        <i class="fa-solid fa-check"></i>
+       Personal training
+       </p>
+       </div>  
+       <button type="submit" data-aos="zoom-in" data-aos-duration="1500">Buy Plan</button>   
+      </div>
+     </div>
+   </section>
+
+   <section class="faq">
+    <div class="faq-first-div" data-aos="fade-right" data-aos-duration="1500">
+      <h2>Frequently asked questions</h2>
+      <p>Here are some questions from other users</p>
+    </div>
+
+    <div class="faq-item" data-aos="fade-in" data-aos-duration="1500">
+      <div class="faq-question">
+        <h4>This Platform is a property of What?</h4>
+        <span><i class="fa-solid fa-angle-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <p>This Platform is a property of What</p>
+      </div>
+    </div>
+
+    <div class="faq-item" data-aos="fade-in" data-aos-duration="2000">
+      <div class="faq-question">
+        <h4>This Platform is a property of What?</h4>
+        <span><i class="fa-solid fa-angle-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <p>This Platform is a property of What</p>
+      </div>
+    </div>
+
+    <div class="faq-item" data-aos="fade-in" data-aos-duration="2000">
+      <div class="faq-question">
+        <h4>This Platform is a property of What?</h4>
+        <span><i class="fa-solid fa-angle-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <p>This Platform is a property of What</p>
+      </div>
+    </div>
+   </section>
+  </div>
+
+   <footer>
+    <div class="footer">
+      <div class="footer-content">
+      <div class="footer-logo">
+        <div class="logo">
+          <a href="index.html"><img src="/assets/images/Company=Euphoria, Style=Default, Dark mode=False (2).svg" alt="Logo"></a>                         
+        </div>
+        <p>Your ultimate learning companion designed to <br> make studying simpler and more effective.</p>
+        <div class="social-media">
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div>
+        <ul>
+          <b>Company</b>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <b>Support</b>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Guides</a></li>
+          <li><a href="#">API Status</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <b>Legal</b>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms of Policy</a></li>
+          <small>support@edgio.com</small>
+        </ul>
+      </div>
+    </div>
+    </div>
+    <hr>
+      <p class="rights-reserved">@2025 Edgio, Inc. All rights reverved</p>
+  </footer>
+
+<!-- 
+  <section id="for-tutors-section" class="allPadding" data-aos="fade-up" data-aos-duration="1500">
+    <div data-aos="fade-right" data-aos-duration="1500">
+      <small>Our Reviews <span></span></small>
+      <h4>Why Choose Us?</h4>
+    </div>
+    <div class="review-card">
+      <div class="review-card2">
+        <div id="virtual-campus" data-aos="zoom-in" data-aos-duration="1500">
+          <div>
+            <svg width="45" height="44" viewBox="0 0 45 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M26.997 23.6405C26.7193 24.7894 25.4068 25.6014 22.7818 27.2254C20.2441 28.7951 18.9755 29.5801 17.9529 29.2646C17.5301 29.134 17.145 28.8864 16.8343 28.545C16.083 27.7196 16.083 26.1186 16.083 22.9167C16.083 19.7147 16.083 18.1137 16.8343 17.2882C17.145 16.947 17.5301 16.6992 17.9529 16.5688C18.9755 16.2533 20.2441 17.0382 22.7818 18.608C25.4068 20.2319 26.7193 21.0439 26.997 22.1929C27.1116 22.6671 27.1116 23.1662 26.997 23.6405Z" stroke="#BF5513" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M38.9961 20.1667C39.0003 21.0285 39.0003 21.9437 39.0003 22.9167C39.0003 31.1269 39.0003 35.2321 36.4498 37.7828C33.8991 40.3333 29.7939 40.3333 21.5837 40.3333C13.3734 40.3333 9.26822 40.3333 6.7176 37.7828C4.16699 35.2321 4.16699 31.1269 4.16699 22.9167C4.16699 14.7064 4.16699 10.6012 6.7176 8.05061C9.26822 5.5 13.3734 5.5 21.5837 5.5C22.5566 5.5 23.4718 5.5 24.3337 5.50424" stroke="#BF5513" stroke-width="3" stroke-linecap="round"/>
+            <path d="M34.4167 3.6665L34.8895 4.94439C35.5095 6.62004 35.8195 7.45787 36.4308 8.06905C37.042 8.68025 37.8798 8.99027 39.5555 9.61032L40.8333 10.0832L39.5555 10.556C37.8798 11.1761 37.042 11.4861 36.4308 12.0973C35.8195 12.7085 35.5095 13.5463 34.8895 15.2219L34.4167 16.4998L33.9438 15.2219C33.3238 13.5463 33.0138 12.7085 32.4026 12.0973C31.7913 11.4861 30.9535 11.1761 29.2778 10.556L28 10.0832L29.2778 9.61032C30.9535 8.99027 31.7913 8.68025 32.4026 8.06905C33.0138 7.45787 33.3238 6.62004 33.9438 4.94439L34.4167 3.6665Z" stroke="#BF5513" stroke-width="3" stroke-linejoin="round"/>
+            </svg>
+             <h4>Virtual<br>Campus</h4>
+            </div>
+          <p>Experience a connected learning environment with our immersive virtual campus</p>
+        </div>
+
+        <div id="text-to-voice" data-aos="zoom-in" data-aos-duration="1500">
+          <div><svg width="44" height="43" viewBox="0 0 44 43" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30.9587 19.7085C30.9587 24.656 26.9478 28.6668 22.0003 28.6668C17.0528 28.6668 13.042 24.656 13.042 19.7085V12.5418C13.042 7.59429 17.0528 3.5835 22.0003 3.5835" stroke="#0E882E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M36.3337 19.7085C36.3337 27.6246 29.9164 34.0418 22.0003 34.0418M22.0003 34.0418C14.0842 34.0418 7.66699 27.6246 7.66699 19.7085M22.0003 34.0418V39.4168" stroke="#0E882E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M26.1791 8.32446C28.3411 8.05539 30.0548 6.34166 30.3239 4.17953C30.3648 3.85223 30.6282 3.5835 30.958 3.5835C31.2879 3.5835 31.5512 3.85223 31.5921 4.17953C31.8612 6.34166 33.5749 8.05539 35.7369 8.32446C36.0643 8.36519 36.333 8.62867 36.333 8.9585C36.333 9.28834 36.0643 9.55181 35.7369 9.59253C33.5749 9.8616 31.8612 11.5753 31.5921 13.7375C31.5512 14.0648 31.2879 14.3335 30.958 14.3335C30.6282 14.3335 30.3648 14.0648 30.3239 13.7375C30.0548 11.5753 28.3411 9.8616 26.1791 9.59253C25.8518 9.55181 25.583 9.28834 25.583 8.9585C25.583 8.62867 25.8518 8.36519 26.1791 8.32446Z" stroke="#0E882E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+             <h4>Text to <br>Voice</h4></div>
+          <p>Easily convert text into natural, clear speech for hands-free learning</p>
+        </div>
+    </div>
+  </section> -->
+
+  </div>
+</body>
+</html>
